@@ -13,4 +13,4 @@ Nästa lektion ska jag skriva klart min kod och förbereda presentationen för u
 ## 5/19
 
 Idag har jag gjort färdigt mitt arbete och har börjat med min presentation.
-Ska göra klart den till nästa lektion då mitt arbete ska presenteras.
+Ska göra klart den till nästa lektion då mitt projekt ska presenteras.
