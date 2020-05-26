@@ -6,11 +6,11 @@ Idag har jag Kodat med minerat block-kod i Code.org för att få inspiration och
 
 ## 5/12
 
-Idag har jag börjat koda en egen kod samt fått inspiration av att kolla igenom andra koder ur andra projekt som finns på hemsidan.
+Idag har jag börjat med en kurs samt kollat igenom block koder från andra koder och kurser.
 
-Nästa lektion ska jag skriva klart min kod och förbereda presentationen för uppgiften.
+Nästa lektion ska jag göra klart mitt kurs program och förbereda presentationen för uppgiften.
 
 ## 5/19
 
-Idag har jag gjort färdigt mitt arbete och har börjat med min presentation.
-Ska göra klart den till nästa lektion då mitt projekt ska presenteras.
+Idag har jag gjort färdigt kursen och har börjat med min presentation.
+Ska göra klart den till nästa lektion då det ska presenteras.
